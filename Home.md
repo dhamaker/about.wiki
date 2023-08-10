@@ -1,3 +1,3 @@
-# About
+# Home
 
-[page 1](page1.md)
+* [Privacy Failures ED](privacy-broken-draft.md)
