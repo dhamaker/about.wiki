@@ -1,11 +1,12 @@
-## Description
-
 /About/ is professional site.  Content is authored in HTML and markdown and published using Jekyll and HTML templates.
 
+## Features
 * Resume is HTML
-* Portfoio is HTML
+* Portfolio is HTML
 * Ideas migrate to MD
-
+* Contact page with downloadable vcf
+* Privacy policy demo
+* Links to static site and LinkedIn profile
 
 ## Change Log
 
