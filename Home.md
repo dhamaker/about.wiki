@@ -1,3 +1,3 @@
-# Home
+# TOC
 
 * [Privacy Failures ED](privacy-broken-draft.md)
