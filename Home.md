@@ -1,5 +1,11 @@
 /About/ is professional site.  Content is authored in HTML and markdown and published using Jekyll and HTML templates.
 
+
+## Change Log
+
+* 2023 - Migrated to Github Pages published with Jekyll. Moved blog > ideas.
+* 2020 - Created as static site published on users.lmi.net/dhamaker
+
 ## Features
 * Resume as HTML and PDF 
 * Portfolio
@@ -19,8 +25,3 @@
 - /ideas/* 
 - favicon.ico
 - Linkedin icon
-
-## Change Log
-
-* 2023 - Migrated to Github Pages published with Jekyll. Moved blog > ideas.
-* 2020 - Created as static site published on users.lmi.net/dhamaker
