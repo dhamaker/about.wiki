@@ -1,12 +1,24 @@
 /About/ is professional site.  Content is authored in HTML and markdown and published using Jekyll and HTML templates.
 
 ## Features
-* Resume is HTML
-* Portfolio is HTML
-* Ideas migrate to MD
-* Contact page with downloadable vcf
-* Privacy policy demo
+* Resume as HTML and PDF 
+* Portfolio
+* Ideas
+* Contact with downloadable vcf
+* Privacy Policy example
 * Links to static site and LinkedIn profile
+
+## Inventory
+- home.md 
+- resume.md
+- contact.md
+- privacy.md
+- doug-hamaker.vcf
+- doug-hamaker-resume.pdf
+- /portfolio/*
+- /ideas/* 
+- favicon.ico
+- Linkedin icon
 
 ## Change Log
 
