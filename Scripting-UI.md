@@ -1,7 +1,7 @@
 Words First. Experiment in design exploration by scripting UX dialog.
 
 ## Experiment
-* [General](account/README.MD)
-* [New Account](account/script/new.md)
-* [Log In](account/script/access.md)
-* [Manage Account](account/script/manage.md)
+* [Account Requirements](account/README.MD)
+* [New Account script](account/script/new.md)
+* [Log In script](account/script/access.md)
+* [Manage Account script](account/script/manage.md)
